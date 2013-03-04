@@ -10,6 +10,6 @@ After first bootstrap, PC can **sync** itself to a **central image**. It is poss
 
 Is it possible to manage also group of machine with a **profile**. Each profile can manage default printer for a zone for example.
 
-Livenet can distribute also **virtual machines** with incremental binary updates. Is is possible for a user to run linux desktop or a **win** desktop as simple work session after login.
+Livenet can distribute also **virtual machines** and manage them with incremental binary updates. It is possible for a user to run linux desktop or a **win** desktop as simple **session** after login. This session is like a read only session where user cannot make change to guest system.
 
 
