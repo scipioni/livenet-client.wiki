@@ -1,1 +1,1 @@
-Read [Introduction](introduction) to livenet system.
+Read [introduction](Introduction) to livenet system.
