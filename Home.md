@@ -1,1 +1,1 @@
-Welcome to the livenet wiki!
+Read [Introduction](introduction) to livenet system.
