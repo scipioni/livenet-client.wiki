@@ -12,4 +12,4 @@ Is it possible to manage also group of machine with a **profile**. Each profile 
 
 Livenet can distribute also **virtual machines** and manage them with incremental binary updates. It is possible for a user to run linux desktop or a **win** desktop as simple **session** after login. This session is like a read only session where user cannot make change to guest system.
 
-
+Livenet is heavily based on a standard ubuntu system without change it. Standards are preserved and Livenet simply add some features. For example, the image to be distributed can be built complete with all the necessary software to a certain organization or school using traditional debian skills.
