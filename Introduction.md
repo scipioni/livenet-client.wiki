@@ -1,6 +1,6 @@
-Livenet is a system to deploy linux (and virtual machines) on hundreds of machines. 
+Livenet is a system to deploy linux (and virtual machines) on hundreds of machines. It is a [http://en.wikipedia.org/wiki/Fat_client](fat client) system with or without diskless mode.
 
-Specifically there is a **server** that can distribute and keep synced other machines on a local network called **clients**.
+Specifically there is a **server** that can distribute and keep synced other machines on a local network called **clients**. Server is **not critical** and it is not a powerful machine (the opposite of terminal server). It is only needed on first install on a new PC and to distribute changes or upgrades.
 
 Deployment of a **complete ubuntu desktop** on a new PC, without operating system, is performed directly on it by PXE, boot CD or boot usb key in **two minutes**.
 
